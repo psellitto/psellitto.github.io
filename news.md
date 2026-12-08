@@ -37,7 +37,7 @@ The document can be dowloaded [here](https://cloud.ipsl.fr/index.php/apps/onlyof
 
 <br>
 
-<h3 class="evidenza"> Dec. 2026: New accepted published </h3>
+<h3 class="evidenza"> Dec. 2026: New published paper on geo-engineering impacts on stratospheric ozone </h3>
 * Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
 
 <br>
@@ -45,7 +45,7 @@ The document can be dowloaded [here](https://cloud.ipsl.fr/index.php/apps/onlyof
 
 ### News Archive
 
-### Nov. 2026: Synthesis and SWOT analysis for the Workshop "La stratosphère et ses interfaces: dynamique, transport et couplages associés" are now available (in French)
+#### Nov. 2026: Synthesis and SWOT analysis for the Workshop "La stratosphère et ses interfaces: dynamique, transport et couplages associés" are now available (in French)
 On 6-8 October 2025, the national workshop "La stratosphère et ses interfaces: dynamique, transport et couplages associés" took place in Paris. More info on the [workshop website](https://atelierstrato.sciencesconf.org/).
 
 A [general synthesis](https://atelierstrato.sciencesconf.org/data/pages/AtelierStrato_Synthe_se_ge_ne_rale.pdf) and a [SWOT analysis](https://atelierstrato.sciencesconf.org/data/pages/AtelierStrato_SWOT.pdf), describing the general landscape and perspectives of the French research in the field of the Earth's stratosphere, are now available. 

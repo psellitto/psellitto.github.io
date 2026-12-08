@@ -30,6 +30,11 @@ permalink: /news/
 
 </style>
 
+<h3 class="evidenza"> Dec. 2026: Submissions are now open for EGU GA 2027 </h3>
+Please consider submitting an abstract for the [CL3.1.8 session](https://meetingorganizer.copernicus.org/EGU27/session/60884) "Advances in Understanding Solar Radiation Modification Technologies and their Impact on the Earth System", for which I contribute as invited speaker.
+
+<br>
+
 <h3 class="evidenza"> Dec. 2026: The IPSL "éclairage sur événement El-Niño 2026-2027" document (in French) is now published </h3>
 This document describes the state of knowledge and expected impacts of the exceptional El Nino event 2026-2027, including my contribution on the expected impacts on extreme fires during the austral fire season.
 

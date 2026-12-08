@@ -30,7 +30,14 @@ permalink: /news/
 
 </style>
 
-<h3 class="evidenza"> Nov. 2026: New accepted published </h3>
+<h3 class="evidenza"> Dec. 2026: The IPSL "éclairage sur événement El-Niño 2026-2027" document (in French) is now published </h3>
+This document describes the state of knowledge and expected impacts of the exceptional El Nino event 2026-2027, including my contribution on the expected impacts on extreme fires during the austral fire season.
+
+The document can be dowloaded [here](https://cloud.ipsl.fr/index.php/apps/onlyoffice/s/7iDEwfRbjYKmyL7?fileId=2709052). A summary is [here](https://cloud.ipsl.fr/index.php/apps/onlyoffice/s/sCzejwTEaG6px5W?fileId=2741167).
+
+<br>
+
+<h3 class="evidenza"> Dec. 2026: New accepted published </h3>
 * Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
 
 <br>

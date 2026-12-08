@@ -20,7 +20,7 @@ In this section, information about the courses that I lead in the academic year 
   * **Material**:
     - [Introduction au système climatique]({{ '/assets/Aerosols_Climat_S1.pdf' | relative_url }}){:target="_blank" rel="noopener noreferrer"}
     - [Tendances climatiques et gouvernance]({{ '/assets/Aerosols_Climat_S2.pdf' | relative_url }}){:target="_blank" rel="noopener noreferrer"}
-    - [S3]
+    - [Les aérosols atmosphériques: Sources, processus et propriétés]({{ '/assets/Aerosols_Climat_S3.pdf' | relative_url }}){:target="_blank" rel="noopener noreferrer"}
     - [S4]
     - [S5]
 

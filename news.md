@@ -31,7 +31,7 @@ permalink: /news/
 </style>
 
 <h3 class="evidenza"> Dec. 2026: New published paper on SCV vortex characterisation during North American fires 2025 </h3>
-* Vieille, L., Duchamp, C., Berthet, G., Legras, B., Jégou, F., Podglajen, A., Sellitto, P.,   Khaykin, S., Soares, O., Franco, B., Clarisse, L., Renard, J.-B., Briaud, E., Chevrier, S., Lecas, T., Bourassa, A., Zawada, D., New Formation of a Smoke Charged Vortex from the 2025 Canadian Wildfires. ESS Open Archive [preprint], DOI: <https://doi.org/10.22541/essoar.15005895/v1>, Accepted for for publication on Geophysical Research Letters, 2026.
+* Vieille, L., Duchamp, C., Berthet, G., Legras, B., Jégou, F., Podglajen, A., Sellitto, P., Khaykin, S., Soares, O., Franco, B., Clarisse, L., Renard, J.-B., Briaud, E., Chevrier, S., Lecas, T., Bourassa, A., Zawada, D., The 2025 Canadian wildfires: A newly observed smoke-charged vortex. Geophysical Research Letters, 53, e2026GL125252. https://doi.org/10.1029/2026GL125252, 2026.
 
 <h3 class="evidenza"> Dec. 2026: Submissions are now open for EGU GA 2027 </h3>
 Please consider submitting an abstract for the [CL3.1.8 session](https://meetingorganizer.copernicus.org/EGU27/session/60884) "Advances in Understanding Solar Radiation Modification Technologies and their Impact on the Earth System", for which I contribute as invited speaker.

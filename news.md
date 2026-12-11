@@ -30,6 +30,9 @@ permalink: /news/
 
 </style>
 
+<h3 class="evidenza"> Dec. 2026: New published paper on SCV vortex characterisation during North American fires 2025 </h3>
+* Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
+
 <h3 class="evidenza"> Dec. 2026: Submissions are now open for EGU GA 2027 </h3>
 Please consider submitting an abstract for the [CL3.1.8 session](https://meetingorganizer.copernicus.org/EGU27/session/60884) "Advances in Understanding Solar Radiation Modification Technologies and their Impact on the Earth System", for which I contribute as invited speaker.
 
@@ -38,12 +41,12 @@ This document describes the state of knowledge and expected impacts of the excep
 
 The document can be dowloaded [here](https://cloud.ipsl.fr/index.php/apps/onlyoffice/s/7iDEwfRbjYKmyL7?fileId=2709052). A summary is [here](https://cloud.ipsl.fr/index.php/apps/onlyoffice/s/sCzejwTEaG6px5W?fileId=2741167).
 
-<h3 class="evidenza"> Dec. 2026: New published paper on geo-engineering impacts on stratospheric ozone </h3>
-* Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
-
 <br>
 
 ### News Archive
+
+#### Dec. 2026: New published paper on geo-engineering impacts on stratospheric ozone
+* Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
 
 #### Nov. 2026: Synthesis and SWOT analysis for the Workshop "La stratosphère et ses interfaces: dynamique, transport et couplages associés" are now available (in French)
 On 6-8 October 2025, the national workshop "La stratosphère et ses interfaces: dynamique, transport et couplages associés" took place in Paris. More info on the [workshop website](https://atelierstrato.sciencesconf.org/).

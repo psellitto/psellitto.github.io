@@ -31,7 +31,7 @@ permalink: /news/
 </style>
 
 <h3 class="evidenza"> Dec. 2026: New published paper on SCV vortex characterisation during North American fires 2025 </h3>
-* Kosary, M., Sellitto, P., Höpfner, M., Funke, B., Hoffmann, A., Ungermann, J., Errera, Q., Tilmes, S., and Sinnhuber, B.-M.: Characterising the long-term effects of stratospheric aerosol injection geoengineering on the stratospheric ozone layer with mid-infrared limb emission sounding instruments, Atmos. Meas. Tech., 19, 8123–8142, [https://doi.org/10.5194/amt-19-8123-2026](https://doi.org/10.5194/amt-19-8123-2026), 2026.
+* Vieille, L., Duchamp, C., Berthet, G., Legras, B., Jégou, F., Podglajen, A., Sellitto, P.,   Khaykin, S., Soares, O., Franco, B., Clarisse, L., Renard, J.-B., Briaud, E., Chevrier, S., Lecas, T., Bourassa, A., Zawada, D., New Formation of a Smoke Charged Vortex from the 2025 Canadian Wildfires. ESS Open Archive [preprint], DOI: <https://doi.org/10.22541/essoar.15005895/v1>, Accepted for for publication on Geophysical Research Letters, 2026.
 
 <h3 class="evidenza"> Dec. 2026: Submissions are now open for EGU GA 2027 </h3>
 Please consider submitting an abstract for the [CL3.1.8 session](https://meetingorganizer.copernicus.org/EGU27/session/60884) "Advances in Understanding Solar Radiation Modification Technologies and their Impact on the Earth System", for which I contribute as invited speaker.
